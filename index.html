@@ -14,15 +14,15 @@
         <nav>
             <ul>
                 <li><a href="#">Home</a></li>
-                <li><a href="#">Granny</a></li>
-                <li><a href="#">Geyster</a></li>
+                <li><a href="#" id="granny-link">Granny</a></li>
+                <li><a href="#" id="geyser-link">Geyser</a></li>
                 <li><a href="#">More</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="container">
-        <section>
+        <section id="granny-section">
             <h1>Granny's Visit Checker</h1>
             <p class="intro-text">Enter the details below.</p>
 
@@ -44,6 +44,12 @@
             <button id="check-schedule">Check Next Visit</button>
 
             <div id="next-appearance"></div>
+        </section>
+
+        <section id="geyser-section" style="display: none;">
+            <h1>Geyser Schedule</h1>
+            <p class="intro-text">This feature is coming soon!</p>
+            <div id="next-appearance-geyser"></div>
         </section>
 
         <a href="#hidden-paragraph" id="show-more-btn">Want to know more?</a>
